@@ -39,8 +39,8 @@
 
 | Параметр | Значение |
 |----------|----------|
-| Репозиторий | [PLACEHOLDER: ссылка на GitHub-репо] |
-| URL Mini App | [PLACEHOLDER: https://username.github.io/repo-name/] |
+| Репозиторий | https://github.com/FrigateCaptain/evolution-miniapp |
+| URL Mini App | https://frigatecaptain.github.io/evolution-miniapp/ |
 | Ветка деплоя | main |
 
 ---

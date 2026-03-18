@@ -24,8 +24,8 @@ Telegram Mini App для канала @management_evolution («Жандаров 
 ## Связанные ресурсы
 
 - **Канал:** https://t.me/management_evolution
-- **GitHub-репозиторий:** [PLACEHOLDER: создать, добавить ссылку]
-- **URL Mini App (GitHub Pages):** [PLACEHOLDER: после деплоя]
+- **GitHub-репозиторий:** https://github.com/FrigateCaptain/evolution-miniapp
+- **URL Mini App (GitHub Pages):** https://frigatecaptain.github.io/evolution-miniapp/
 - **Шаблон Mini App:** [Cursor/technical/telegram-miniapp-example/index.html](../technical/telegram-miniapp-example/index.html)
 - **Инструкция по настройке:** [Cursor/technical/telegram-miniapp-setup.md](../technical/telegram-miniapp-setup.md)
 - **Родственный проект:** [61_Bortovoy_bot_app](../61_Bortovoy_bot_app/) — Mini App для @bortovoyzhurnal
